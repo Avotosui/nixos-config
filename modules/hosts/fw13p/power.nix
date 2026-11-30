@@ -8,7 +8,7 @@
 
         ppdSettings = let
           states = {
-            balanced = "latency-performance";
+            balanced = "accelerator-performance";
             performance = "throughput-performance";
             power-saver = "laptop-battery-powersave";
           };
