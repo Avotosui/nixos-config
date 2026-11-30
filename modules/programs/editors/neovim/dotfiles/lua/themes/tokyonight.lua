@@ -1,5 +1,4 @@
--- hhttps://github.com/folke/tokyonight.nvim 
-require("tokyonight").setup({
+return {
     style = "night",
     light_style = "day",
     -- transparent = true,
@@ -12,5 +11,4 @@ require("tokyonight").setup({
         sidebars = "dark",
         floats = "dark",
     },
-})
-vim.cmd("colorscheme tokyonight")
+}

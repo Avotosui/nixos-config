@@ -1,5 +1,14 @@
-local telescope = require("telescope");
-
-telescope.setup({})
-
-telescope.load_extension("fzf");
+return {
+    "nvim-telescope/telescope.nvim",
+    cmd = "Telescope",
+    dependencies = {
+        "nvim-lua/plenary.nvim",
+        "nvim-tree/nvim-web-devicons",
+        { "nvim-telescope/telescope-fzf-native.nvim", build = "make" },
+    },
+    config = function()
+        local telescope = require("telescope")
+        telescope.setup({})
+        telescope.load_extension("fzf")
+    end,
+}

@@ -1,5 +1,4 @@
--- https://github.com/rebelot/kanagawa.nvim
-require("kanagawa").setup({
+return {
     compile = false,
     undercurl = true,
     commentStyle = { italic = false },
@@ -15,5 +14,4 @@ require("kanagawa").setup({
         dark = "wave",
         light = "lotus",
     },
-})
-vim.cmd("colorscheme kanagawa")
+}

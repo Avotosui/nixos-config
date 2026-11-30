@@ -1,24 +1,27 @@
-local MiniCompletion = require("mini.completion")
-MiniCompletion.setup({
-    lsp_completion = { auto_setup = true },
-})
+return {
+    "nvim-mini/mini.nvim",
+    dependencies = { "rafamadriz/friendly-snippets" },
+    config = function()
+        require("mini.completion").setup({
+            lsp_completion = { auto_setup = true },
+        })
 
-local MiniIcons = require("mini.icons")
-MiniIcons.setup()
+        require("mini.icons").setup()
 
-local MiniNotify = require("mini.notify")
-MiniNotify.setup({
-    content = {
-        format = function(notif)
-            return notif.msg
-        end,
-    },
-})
+        require("mini.notify").setup({
+            content = {
+                format = function(notif)
+                    return notif.msg
+                end,
+            },
+        })
 
-local MiniSnippets = require("mini.snippets")
-MiniSnippets.setup({
-    snippets = {
-        MiniSnippets.gen_loader.from_lang(),
-    },
-})
-MiniSnippets.start_lsp_server({ match = false })
+        local MiniSnippets = require("mini.snippets")
+        MiniSnippets.setup({
+            snippets = {
+                MiniSnippets.gen_loader.from_lang(),
+            },
+        })
+        MiniSnippets.start_lsp_server({ match = false })
+    end,
+}

@@ -1,16 +1,8 @@
 require("vim._core.ui2").enable({})
 
-require("themes.tokyonight")
---require("themes.kanagawa")
-
 vim.g.mapleader = " "
-require("keymaps")
-require("options")
 
-require("plugins.lsp")
-require("plugins.mini")
-require("plugins.netrw")
-require("plugins.rendermarkdown")
-require("plugins.telescope")
-require("plugins.treesitter")
-require("plugins.yazi")
+require("options")
+require("config.lazy")
+require("config.treesitter")
+require("keymaps")

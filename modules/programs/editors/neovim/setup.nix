@@ -1,6 +1,7 @@
 {
   flake.modules.homeManager.programs-editors-neovim = {
     config,
+    lib,
     pkgs,
     ...
   }: {
@@ -9,25 +10,17 @@
       sideloadInitLua = true;
 
       plugins = with pkgs.vimPlugins; [
-        friendly-snippets
-        mini-nvim
-        netrw-nvim
-        nvim-lspconfig
-        nvim-web-devicons
-        render-markdown-nvim
-        telescope-nvim
-        telescope-fzf-native-nvim
-        yazi-nvim
-
         nvim-treesitter.withAllGrammars
-
-        tokyonight-nvim
-        kanagawa-nvim
       ];
 
-      extraPackages = with pkgs; [
-        ripgrep
-      ];
+      extraPackages = with pkgs;
+        [
+          gcc
+          git
+          gnumake
+          ripgrep
+        ]
+        ++ lib.optional (!config.programs.yazi.enable) yazi;
     };
 
     xdg.configFile."nvim" = {
