@@ -40,6 +40,7 @@
       programs-development-cross
       programs-development-direnv
       programs-development-openocd
+      programs-development-perf
       programs-development-stm32
 
       programs-editors-neovim
