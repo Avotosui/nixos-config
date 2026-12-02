@@ -11,6 +11,8 @@
 
       programs-editors-vim
       programs-fhscompat-nixld
+      programs-networking-tailscale
+      programs-networking-openssh
       programs-security-sops
       programs-shells-zsh
 

@@ -27,7 +27,10 @@
 
       programs-customization-starship
 
+      programs-development-bubblewrap
+      programs-development-codex
       programs-development-direnv
+      programs-development-perf
 
       programs-editors-neovim
 

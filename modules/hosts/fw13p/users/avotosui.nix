@@ -36,6 +36,7 @@
 
       programs-desktops-noctaliahyprland
 
+      programs-development-bubblewrap
       programs-development-codex
       programs-development-cross
       programs-development-direnv
