@@ -19,8 +19,8 @@
         hostname = {
           style = "fg:#e3e5e5 bg:#769ff0";
           ssh_only = false;
-          ssh_symbol = " through [ssh](bold dimmed blue)";
-          format = "[$hostname ]($style)$ssh_symbol";
+          ssh_symbol = "through ssh ";
+          format = "[$hostname $ssh_symbol]($style)";
         };
 
         shlvl = {
