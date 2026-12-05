@@ -71,6 +71,7 @@
       programs-utilities-comma
 
       programs-versioncontrol-git
+      programs-versioncontrol-githubcli
 
       system-users-groups
       system-xdg
