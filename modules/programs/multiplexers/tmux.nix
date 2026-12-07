@@ -3,6 +3,7 @@
     programs.tmux = {
       enable = true;
 
+      baseIndex = 1;
       focusEvents = true;
       keyMode = "vi";
       mouse = true;
@@ -15,6 +16,7 @@
         cpu
 
         resurrect
+        sensible
       ];
 
       extraConfig = ''
