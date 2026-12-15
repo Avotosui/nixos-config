@@ -54,6 +54,7 @@
       programs-fun-fastfetch
       programs-fun-onefetch
 
+      programs-gaming-heroic
       programs-gaming-sober
 
       programs-math-qalculate
