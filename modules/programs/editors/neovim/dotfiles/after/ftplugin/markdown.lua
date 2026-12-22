@@ -1,1 +1,1 @@
-vim.opt_local.conceallevel = 3;
+vim.bo.conceallevel = 3;
