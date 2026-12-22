@@ -11,6 +11,8 @@ local servers = {
     "rust_analyzer",
     "superhtml",
     "taplo",
+    "texlab",
+    "tinymist",
     "vtsls",
     "yamlls",
 }
